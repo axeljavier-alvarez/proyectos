@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Axel Javier Alvarez</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-blue-600 selection:text-white">
+
+    <!-- Header / Nav -->
+    <header class="border-b border-slate-200 bg-white/80 backdrop-blur-md sticky top-0 z-50 shadow-xs">
+        <div class="max-w-6xl mx-auto px-6 py-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div>
+                <h1 class="text-2xl md:text-3xl font-extrabold tracking-tight text-slate-900">
+                    Axel Javier Alvarez
+                </h1>
+                <p class="text-md md:text-lg text-slate-600 mt-0.5 font-medium">
+                    Desarrollador Web Full-Stack <span class="text-blue-600">|</span> Estudiante de Ingeniería en
+                    Sistemas
+                </p>
+            </div>
+            <div>
+                <a href="#contacto"
+                    class="inline-flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white font-medium px-5 py-2.5 rounded-lg shadow-sm transition-all duration-200 hover:-translate-y-0.5">
+                    Contactar conmigo
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido Principal -->
+    <main class="space-y-16 py-12 md:py-16">
+
+        <!-- Sobre mí -->
+        <section class="max-w-6xl mx-auto px-6">
+            <div class="bg-white border border-slate-200/80 rounded-2xl p-8 md:p-10 shadow-sm relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-1.5 h-full bg-blue-600"></div>
+                <h2 class="text-xl font-bold mb-5 text-slate-900 flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-blue-600"></span> Sobre mí
+                </h2>
+                <div class="space-y-4 text-slate-600 max-w-3xl text-base md:text-lg leading-relaxed">
+                    <p>
+                        Soy estudiante de Ingeniería en Sistemas y desarrollador web apasionado por construir soluciones
+                        robustas y eficientes. Cuento con experiencia sólida implementando y manteniendo sistemas web
+                        utilizando <strong class="text-blue-600 font-semibold">PHP, Laravel, Livewire y MySQL</strong>.
+                    </p>
+                    <p>
+                        Me enfoco en escribir código limpio y modular, buscando siempre aportar valor al usuario final
+                        mediante interfaces funcionales y arquitecturas bien estructuradas.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stack Tecnológico -->
+        <section class="max-w-6xl mx-auto px-6">
+            <h2 class="text-xl font-bold mb-6 text-slate-900 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-indigo-600"></span> Stack Tecnológico
+            </h2>
+            <div class="flex flex-wrap gap-2.5">
+                <!-- Backend/DB -->
+                <span
+                    class="bg-blue-50 border border-blue-100 text-blue-700 px-3.5 py-1.5 rounded-xl text-sm font-semibold">PHP</span>
+                <span
+                    class="bg-blue-50 border border-blue-100 text-blue-700 px-3.5 py-1.5 rounded-xl text-sm font-semibold">Laravel</span>
+                <span
+                    class="bg-blue-50 border border-blue-100 text-blue-700 px-3.5 py-1.5 rounded-xl text-sm font-semibold">Livewire</span>
+                <span
+                    class="bg-blue-50 border border-blue-100 text-blue-700 px-3.5 py-1.5 rounded-xl text-sm font-semibold">MySQL</span>
+                <!-- Frontend -->
+                <span
+                    class="bg-indigo-50 border border-indigo-100 text-indigo-700 px-3.5 py-1.5 rounded-xl text-sm font-semibold">JavaScript</span>
+                <span
+                    class="bg-indigo-50 border border-indigo-100 text-indigo-700 px-3.5 py-1.5 rounded-xl text-sm font-semibold">Tailwind
+                    CSS</span>
+                <span
+                    class="bg-indigo-50 border border-indigo-100 text-indigo-700 px-3.5 py-1.5 rounded-xl text-sm font-semibold">HTML5
+                    & CSS3</span>
+                <!-- Herramientas/DevOps -->
+                <span
+                    class="bg-emerald-50 border border-emerald-100 text-emerald-700 px-3.5 py-1.5 rounded-xl text-sm font-semibold">Laragon</span>
+                <span
+                    class="bg-emerald-50 border border-emerald-100 text-emerald-700 px-3.5 py-1.5 rounded-xl text-sm font-semibold">Railway</span>
+                <span
+                    class="bg-emerald-50 border border-emerald-100 text-emerald-700 px-3.5 py-1.5 rounded-xl text-sm font-semibold">GitHub</span>
+            </div>
+        </section>
+
+        <!-- Proyectos -->
+        <section class="max-w-6xl mx-auto px-6">
+            <h2 class="text-xl font-bold mb-8 text-slate-900 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-emerald-600"></span> Proyectos
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-8">
+
+                <!-- Proyecto 1 -->
+                <div
+                    class="group bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-xs transition-all duration-300 hover:border-slate-300 hover:shadow-md hover:-translate-y-1">
+                    <div class="relative overflow-hidden h-52 bg-slate-100">
+                        <img src="images/imagen_proyecto_muniguate.png" alt="Constancias de Residencias"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-103">
+                    </div>
+
+                    <div class="p-6 md:p-8 flex flex-col justify-between">
+                        <div>
+                            <h3
+                                class="text-lg font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">
+                                Constancias de Residencias
+                            </h3>
+                            <p class="text-slate-600 mb-6 text-sm leading-relaxed text-justify">
+                                Sistema web desarrollado para automatizar y administrar las constancias de residencia de
+                                los vecinos. La plataforma permite a los usuarios completar un formulario digital y
+                                generar una solicitud personalizada según el trámite elegido, ofreciendo un seguimiento
+                                en tiempo real del estado de su gestión. Por otro lado, el panel administrativo permite
+                                al personal gestionar las solicitudes y tipos de trámites, analizar la documentación
+                                adjunta, programar visitas de campo si es necesario, y realizar la emisión de
+                                constancias junto a la autorización final del documento.
+                            </p>
+                        </div>
+
+                        <div>
+                            <div class="flex flex-wrap gap-1.5 mb-5">
+                                <span
+                                    class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200/60">PHP</span>
+                                <span
+                                    class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200/60">Laravel</span>
+                                <span
+                                    class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200/60">Livewire</span>
+                                <span
+                                    class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200/60">MySQL</span>
+                            </div>
+
+                            <div class="flex flex-col sm:flex-row gap-3 mt-4">
+                                <a href="https://proyectos-desarrollo-social.com/constancia-residencia" target="_blank"
+                                    class="inline-flex items-center justify-center bg-slate-900 hover:bg-slate-800 text-white font-medium px-4 py-2 rounded-lg transition-colors text-sm shadow-xs">
+                                    Ver proyecto
+                                </a>
+
+                                <a href="https://youtu.be/1zN8D4IDW4k" target="_blank"
+                                    class="inline-flex items-center justify-center bg-slate-900 hover:bg-slate-800 text-white font-medium px-4 py-2 rounded-lg transition-colors text-sm shadow-xs">
+                                    Video explicación proyecto
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Proyecto 2 -->
+                <div
+                    class="group bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-xs transition-all duration-300 hover:border-slate-300 hover:shadow-md hover:-translate-y-1">
+                    <div class="relative overflow-hidden h-52 bg-slate-100">
+                        <img src="images/imagen proyecto ajedrez.png" alt="Sistema de Torneos"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-103">
+                    </div>
+
+                    <div class="p-6 md:p-8 flex flex-col justify-between">
+                        <div>
+                            <h3
+                                class="text-lg font-bold text-slate-900 mb-2 group-hover:text-blue-600 transition-colors">
+                                Sistema de Gestión de Torneos de Ajedrez
+                            </h3>
+                            <p class="text-slate-600 mb-6 text-sm leading-relaxed text-justify">
+                                Plataforma web diseñada para el club de ajedrez "Protejo Mi Mente" en Boca del Monte,
+                                donde me desempeño como coordinador. Es un proyecto de años en producción que registra
+                                el histórico de los diferentes torneos realizados desde 2022. El sistema centraliza la
+                                administración de jugadores, el control de los resultados de cada ronda y la gestión de
+                                los torneos. Además, calcula automáticamente un medallero interno y se mantiene en
+                                constante actualización para respaldar cada nuevo evento del club.
+                            </p>
+                        </div>
+
+
+                        <div>
+                            <div class="flex flex-wrap gap-1.5 mb-5">
+                                <span
+                                    class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200/60">PHP</span>
+                                <span
+                                    class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200/60">Laravel</span>
+                                <span
+                                    class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200/60">Livewire</span>
+                                <span
+                                    class="bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md text-xs font-medium border border-slate-200/60">MySQL</span>
+                            </div>
+
+                            <div class="flex flex-col sm:flex-row gap-3 mt-4">
+                                <a href="https://proyectos-desarrollo-social.com/constancia-residencia" target="_blank"
+                                    class="inline-flex items-center justify-center bg-slate-900 hover:bg-slate-800 text-white font-medium px-4 py-2 rounded-lg transition-colors text-sm shadow-xs">
+                                    Ver proyecto
+                                </a>
+
+                                <a href="https://youtu.be/etWth1kwRTw" target="_blank"
+                                    class="inline-flex items-center justify-center bg-slate-900 hover:bg-slate-800 text-white font-medium px-4 py-2 rounded-lg transition-colors text-sm shadow-xs">
+                                    Video explicación proyecto
+                                </a>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer / Contacto -->
+    <footer id="contacto" class="bg-slate-900 text-slate-400 mt-12">
+        <div class="max-w-6xl mx-auto px-6 py-12 md:py-16 grid md:grid-cols-2 gap-8 items-center">
+            <div>
+                <h2 class="text-xl font-bold text-white mb-3">¿Hablamos?</h2>
+                <p class="text-slate-400 max-w-sm text-sm leading-relaxed">
+                    Estoy abierto a nuevas oportunidades como desarrollador donde pueda sumar valor técnico y crecer
+                    profesionalmente.
+                </p>
+            </div>
+
+            <div class="space-y-3 font-medium text-slate-300 text-sm">
+                <div class="flex items-center gap-2">
+                    <span class="text-slate-500 text-xs font-bold uppercase tracking-wider w-16">Email:</span>
+                    <a href="mailto:axjavier4alvarez44@gmail.com"
+                        class="hover:text-blue-400 transition-colors break-all">
+                        axjavier4alvarez44@gmail.com
+                    </a>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="text-slate-500 text-xs font-bold uppercase tracking-wider w-16">GitHub:</span>
+                    <a href="https://github.com/axeljavier-alvarez" target="_blank" rel="noopener"
+                        class="hover:text-blue-400 transition-colors">
+                        @axeljavier-alvarez
+                    </a>
+                </div>
+                <div class="flex items-center gap-2">
+                    <span class="text-slate-500 text-xs font-bold uppercase tracking-wider w-16">LinkedIn:</span>
+                    <a href="#" class="hover:text-blue-400 transition-colors">
+                        Axel Javier Alvarez
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-6xl mx-auto px-6 pb-8 text-center text-xs text-slate-600 border-t border-slate-800 pt-6">
+            &copy; 2026 Axel Javier Alvarez
+        </div>
+    </footer>
+
+</body>
+
+</html>
